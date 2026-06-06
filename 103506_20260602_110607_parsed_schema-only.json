@@ -1,0 +1,88 @@
+{
+  "History": null,
+  "ChangedBy": "<display-name>",
+  "Priority": 2,
+  "ChangedDate": "2026-06-02T09:47:01.23Z",
+  "Id": 123456,
+  "Attachments": [],
+  "Tags": "<tag-one>; <tag-two>",
+  "State": "Ready for Release",
+  "Description": "<work item description>",
+  "Effort": null,
+  "AcceptanceCriteria": "<acceptance criteria>",
+  "BusinessValue": null,
+  "CustomFields": {
+    "WEF_AA2367E9096842DA93B4ED70C2EBE4E7_Kanban.Column.Done": false,
+    "Custom.QA": {
+      "_links": {
+        "avatar": {
+          "href": "<avatar-url>"
+        }
+      },
+      "descriptor": "<descriptor>",
+      "displayName": "<display-name>",
+      "id": "00000000-0000-0000-0000-000000000001",
+      "imageUrl": "<image-url>",
+      "uniqueName": "user@example.com",
+      "url": "<identity-url>"
+    },
+    "WEF_9F4079EC9E4E4AF195A0906A295A0EF3_Kanban.Column.Done": false,
+    "WEF_9F4079EC9E4E4AF195A0906A295A0EF3_System.ExtensionMarker": true,
+    "WEF_AA2367E9096842DA93B4ED70C2EBE4E7_System.ExtensionMarker": true
+  },
+  "IterationPath": "<iteration-path>",
+  "CreatedDate": "2026-05-26T10:29:44Z",
+  "Relations": [
+    {
+      "Type": "System.LinkTypes.Hierarchy-Reverse",
+      "Attributes": {
+        "isLocked": false,
+        "name": "Parent"
+      },
+      "Url": "https://example.invalid/_apis/wit/workItems/99999"
+    },
+    {
+      "Type": "ArtifactLink",
+      "Attributes": {
+        "authorizedDate": "2026-06-02T09:08:06.363Z",
+        "id": 11111,
+        "name": "Fixed in Commit",
+        "resourceCreatedDate": "2026-06-02T09:08:06.363Z",
+        "resourceModifiedDate": "2026-06-02T09:08:06.363Z",
+        "revisedDate": "9999-01-01T00:00:00Z"
+      },
+      "Url": "vstfs:///Git/Commit/<project-id>/<repo-id>/<commit-id>"
+    },
+    {
+      "Type": "ArtifactLink",
+      "Attributes": {
+        "authorizedDate": "2026-06-02T09:09:15.03Z",
+        "id": 22222,
+        "name": "Pull Request",
+        "resourceCreatedDate": "2026-06-02T09:09:15.03Z",
+        "resourceModifiedDate": "2026-06-02T09:09:15.03Z",
+        "revisedDate": "9999-01-01T00:00:00Z"
+      },
+      "Url": "vstfs:///Git/PullRequestId/<project-id>/<repo-id>/<pull-request-id>"
+    },
+    {
+      "Type": "ArtifactLink",
+      "Attributes": {
+        "authorizedDate": "2026-05-26T13:33:52.223Z",
+        "id": 33333,
+        "name": "Pull Request",
+        "resourceCreatedDate": "2026-05-26T13:33:52.223Z",
+        "resourceModifiedDate": "2026-05-26T13:33:52.223Z",
+        "revisedDate": "9999-01-01T00:00:00Z"
+      },
+      "Url": "vstfs:///Git/PullRequestId/<project-id>/<repo-id>/<pull-request-id>"
+    }
+  ],
+  "Type": "Impediment",
+  "Severity": null,
+  "Title": "<work item title>",
+  "CreatedBy": "<display-name>",
+  "AreaPath": "<area-path>",
+  "AssignedTo": "<display-name>",
+  "Comments": []
+}

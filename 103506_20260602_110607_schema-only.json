@@ -1,0 +1,172 @@
+{
+  "fields": {
+    "Custom.QA": {
+      "_links": {
+        "avatar": {
+          "href": "<avatar-url>"
+        }
+      },
+      "descriptor": "<descriptor>",
+      "displayName": "<display-name>",
+      "id": "00000000-0000-0000-0000-000000000001",
+      "imageUrl": "<image-url>",
+      "uniqueName": "user@example.com",
+      "url": "<identity-url>"
+    },
+    "Microsoft.VSTS.CMMI.Blocked": "No",
+    "Microsoft.VSTS.Common.ActivatedBy": {
+      "_links": {
+        "avatar": {
+          "href": "<avatar-url>"
+        }
+      },
+      "descriptor": "<descriptor>",
+      "displayName": "<display-name>",
+      "id": "00000000-0000-0000-0000-000000000002",
+      "imageUrl": "<image-url>",
+      "uniqueName": "user@example.com",
+      "url": "<identity-url>"
+    },
+    "Microsoft.VSTS.Common.ActivatedDate": "2026-05-26T10:58:10.18Z",
+    "Microsoft.VSTS.Common.BacklogPriority": 112290.0,
+    "Microsoft.VSTS.Common.Priority": 2,
+    "Microsoft.VSTS.Common.StateChangeDate": "2026-05-28T12:31:47.597Z",
+    "Microsoft.VSTS.TCM.ReproSteps": "<div><p><work item repro steps html></p></div>",
+    "System.AreaId": 722,
+    "System.AreaLevel1": "<area-level-1>",
+    "System.AreaLevel2": "<area-level-2>",
+    "System.AreaLevel3": "<area-level-3>",
+    "System.AreaPath": "<area-path>",
+    "System.AssignedTo": {
+      "_links": {
+        "avatar": {
+          "href": "<avatar-url>"
+        }
+      },
+      "descriptor": "<descriptor>",
+      "displayName": "<display-name>",
+      "id": "00000000-0000-0000-0000-000000000003",
+      "imageUrl": "<image-url>",
+      "uniqueName": "user@example.com",
+      "url": "<identity-url>"
+    },
+    "System.AuthorizedAs": {
+      "_links": {
+        "avatar": {
+          "href": "<avatar-url>"
+        }
+      },
+      "descriptor": "<descriptor>",
+      "displayName": "<service-account-display-name>",
+      "id": "00000000-0000-0000-0000-000000000004",
+      "imageUrl": "<image-url>",
+      "uniqueName": "<service-account-unique-name>",
+      "url": "<identity-url>"
+    },
+    "System.AuthorizedDate": "2026-06-02T09:47:01.23Z",
+    "System.BoardColumnDone": false,
+    "System.ChangedBy": {
+      "_links": {
+        "avatar": {
+          "href": "<avatar-url>"
+        }
+      },
+      "descriptor": "<descriptor>",
+      "displayName": "<display-name>",
+      "id": "00000000-0000-0000-0000-000000000005",
+      "imageUrl": "<image-url>",
+      "uniqueName": "user@example.com",
+      "url": "<identity-url>"
+    },
+    "System.ChangedDate": "2026-06-02T09:47:01.23Z",
+    "System.CommentCount": 0,
+    "System.CreatedBy": {
+      "_links": {
+        "avatar": {
+          "href": "<avatar-url>"
+        }
+      },
+      "descriptor": "<descriptor>",
+      "displayName": "<display-name>",
+      "id": "00000000-0000-0000-0000-000000000006",
+      "imageUrl": "<image-url>",
+      "uniqueName": "user@example.com",
+      "url": "<identity-url>"
+    },
+    "System.CreatedDate": "2026-05-26T10:29:44Z",
+    "System.Id": 123456,
+    "System.IterationId": 873,
+    "System.IterationLevel1": "<iteration-level-1>",
+    "System.IterationLevel2": "<iteration-level-2>",
+    "System.IterationLevel3": "<iteration-level-3>",
+    "System.IterationPath": "<iteration-path>",
+    "System.NodeName": "<node-name>",
+    "System.Parent": 99999,
+    "System.PersonId": 35230197,
+    "System.Reason": "<reason>",
+    "System.Rev": 14,
+    "System.RevisedDate": "9999-01-01T00:00:00Z",
+    "System.State": "Ready for Release",
+    "System.Tags": "<tag-one>; <tag-two>",
+    "System.TeamProject": "<team-project>",
+    "System.Title": "<work item title>",
+    "System.Watermark": 1072685,
+    "System.WorkItemType": "Impediment",
+    "WEF_9F4079EC9E4E4AF195A0906A295A0EF3_Kanban.Column.Done": false,
+    "WEF_9F4079EC9E4E4AF195A0906A295A0EF3_System.ExtensionMarker": true,
+    "WEF_AA2367E9096842DA93B4ED70C2EBE4E7_Kanban.Column.Done": false,
+    "WEF_AA2367E9096842DA93B4ED70C2EBE4E7_System.ExtensionMarker": true
+  },
+  "id": 123456,
+  "multilineFieldsFormat": {
+    "Microsoft.VSTS.TCM.ReproSteps": "html"
+  },
+  "relations": [
+    {
+      "attributes": {
+        "isLocked": false,
+        "name": "Parent"
+      },
+      "rel": "System.LinkTypes.Hierarchy-Reverse",
+      "url": "https://example.invalid/_apis/wit/workItems/99999"
+    },
+    {
+      "attributes": {
+        "authorizedDate": "2026-06-02T09:08:06.363Z",
+        "id": 11111,
+        "name": "Fixed in Commit",
+        "resourceCreatedDate": "2026-06-02T09:08:06.363Z",
+        "resourceModifiedDate": "2026-06-02T09:08:06.363Z",
+        "revisedDate": "9999-01-01T00:00:00Z"
+      },
+      "rel": "ArtifactLink",
+      "url": "vstfs:///Git/Commit/<project-id>/<repo-id>/<commit-id>"
+    },
+    {
+      "attributes": {
+        "authorizedDate": "2026-06-02T09:09:15.03Z",
+        "id": 22222,
+        "name": "Pull Request",
+        "resourceCreatedDate": "2026-06-02T09:09:15.03Z",
+        "resourceModifiedDate": "2026-06-02T09:09:15.03Z",
+        "revisedDate": "9999-01-01T00:00:00Z"
+      },
+      "rel": "ArtifactLink",
+      "url": "vstfs:///Git/PullRequestId/<project-id>/<repo-id>/<pull-request-id>"
+    },
+    {
+      "attributes": {
+        "authorizedDate": "2026-05-26T13:33:52.223Z",
+        "id": 33333,
+        "name": "Pull Request",
+        "resourceCreatedDate": "2026-05-26T13:33:52.223Z",
+        "resourceModifiedDate": "2026-05-26T13:33:52.223Z",
+        "revisedDate": "9999-01-01T00:00:00Z"
+      },
+      "rel": "ArtifactLink",
+      "url": "vstfs:///Git/PullRequestId/<project-id>/<repo-id>/<pull-request-id>"
+    }
+  ],
+  "rev": 14,
+  "url": "https://example.invalid/_apis/wit/workItems/123456"
+}
